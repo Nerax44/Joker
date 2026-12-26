@@ -1,0 +1,638 @@
+#1
+down for the count	knocked out
+out cold	unconscious
+out like a light	fast asleep
+the heat dies down	things calm down
+when the dust settles	when everything calms down
+{lose} the [assholes|asshole|bastards|guards|cops|tail|pursuers|soldiers]	{escape} from the []
+{give} me the slip	{escape} from me
+{shake} off the [guards|cops|tail|pursuers]	{escape} from the []
+{call} it a day	{finish} for today
+{call} it a night	{finish} for tonight
+{call} it quits	{give} up
+{throw} in the towel	{give} up
+something up my sleeve	a secret plan
+an ace up my sleeve	a secret advantage
+a trick up my sleeve	a secret trick
+a few tricks up my sleeve	a few secret tricks
+{bark} up the wrong tree	{look} in the wrong place
+{kick} the bucket	{die}
+{bite} the dust	{die}
+{croak} on me	{die}
+six feet under	dead
+pushing up daisies	dead
+{pull} my own weight	{do} my share of the work
+{pull} my weight	{do} my share of the work
+cut it out	stop it
+knock it off	stop it
+cut the crap	stop talking nonsense
+cut to the chase	get to the point
+{get} on my nerves	{annoy} me
+{get} on my case	{bother} me
+{get} under my skin	{annoy} me
+{drive} me up the wall	{annoy} me very much
+{drive} me crazy	{make} me mad
+{drive} me nuts	{make} me mad
+break a leg out there	good luck out there
+break a leg!	good luck!
+{cost} an arm and a leg	{cost} a lot of money
+{cost} a fortune	{cost} a lot of money
+{cost} a pretty penny	{cost} a lot of money
+dirt cheap	very cheap
+a piece of cake	very easy
+easy as pie	very easy
+a walk in the park	very easy
+a cakewalk	very easy
+no sweat	no problem
+no biggie	no problem
+under the weather	unwell
+{feel} blue	{feel} sad
+down in the dumps	sad
+on edge	nervous
+on cloud nine	very happy
+over the moon	very happy
+{lose} my cool	{get} angry
+{lose} my temper	{get} angry
+{blow} my top	{get} very angry
+{blow} a fuse	{get} very angry
+{fly} off the handle	{get} very angry
+{hit} the roof	{get} very angry
+keep it together	calm down
+pull yourself together	calm down
+get a grip	calm down
+get a hold of yourself	calm down
+hold your horses	wait a moment
+hang in there	stay strong
+chin up	don't be sad
+cheer up	don't be sad
+snap out of it	come to your senses
+take it easy	relax
+chill out	relax
+hold it right there	stop right there
+not so fast	wait
+{play} it by ear	{decide} as we go
+{play} it cool	{act} calm
+{play} it safe	{be} careful
+{play} dumb	{pretend} not to understand
+{play} dead	{pretend} to be dead
+{play} hard to get	{pretend} not to be interested
+{play} along with me	{pretend} to agree with me
+{play} hooky	{skip} classes
+{pull} my leg	{joke} with me
+{pull} a fast one on me	{deceive} me
+{pull} the wool over my eyes	{deceive} me
+{take} me for a ride	{deceive} me
+{sell} me out	{betray} me
+{stab} me in the back	{betray} me
+{throw} me under the bus	{betray} me
+{rat} me out	{betray} me
+{turn} my back on me	{abandon} me
+{stand} me up	{fail} to come to me
+{let} me down	{disappoint} me
+{let} the cat out of the bag	{reveal} the secret
+{spill} the beans	{reveal} the secret
+{come} clean	{tell} the truth
+{beat} around the bush	{avoid} the subject
+beat it!	go away!
+buzz off	go away
+get lost!	go away!
+scram!	go away!
+piss off	go away
+take a hike	go away
+get out of my hair	leave me alone
+get off my back	leave me alone
+give me a break	leave me alone
+mind your own business	this does not concern you
+none of your business	this does not concern you
+none of your beeswax	this does not concern you
+butt out	do not interfere
+{stick} my nose into	{interfere} in
+{poke} my nose into	{interfere} in
+{cross} the line	{go} too far
+{push} my luck	{take} too much risk
+{press} my luck	{take} too much risk
+{ask} for trouble	{provoke} trouble
+{play} with fire	{do} something dangerous
+{skate} on thin ice	{do} something dangerous
+on thin ice	in a dangerous position
+in hot water	in trouble
+in deep shit	in big trouble
+in deep trouble	in big trouble
+in a pickle	in trouble
+in a jam	in trouble
+in a bind	in trouble
+up shit creek	in big trouble
+up the creek	in big trouble
+between a rock and a hard place	with no good choice
+{bite} off more than I can chew	{take} on too much
+{bite} off more than you can chew	{take} on too much
+{bite} the bullet	{endure} it
+{bite} my tongue	{stay} silent
+{hold} my tongue	{stay} silent
+cat got your tongue	why are you silent
+{zip} my lip	{stay} silent
+my lips are sealed	I will keep the secret
+{keep} a lid on it	{keep} it secret
+{keep} it under wraps	{keep} it secret
+{keep} me posted	{keep} me informed
+{keep} me in the loop	{keep} me informed
+{keep} an eye out for	{watch} for
+{keep} my eyes peeled	{watch} carefully
+{keep} my chin up	{stay} cheerful
+{keep} my cool	{stay} calm
+{keep} my guard up	{stay} alert
+{let} my guard down	{lose} my caution
+{watch} my back	{protect} me from behind
+I've got your back	I will protect you
+I got your back	I will protect you
+{have} my back	{support} me
+on the same page	in agreement
+{see} eye to eye	{agree}
+{meet} me halfway	{compromise} with me
+{bury} the hatchet	{make} peace
+no hard feelings	don't be offended
+let bygones be bygones	let us forget the past
+water under the bridge	in the past
+{turn} over a new leaf	{start} a new life
+back to square one	back to the beginning
+back to the drawing board	back to the beginning
+{go} the extra mile	{make} a special effort
+{go} all out	{use} full strength
+{go} down in flames	{fail} completely
+{go} south	{go} badly
+{go} to hell in a handbasket	{get} much worse
+{go} haywire	{break} down
+on the fritz	broken
+{give} it a shot	{try} it
+{give} it a go	{try} it
+{give} it a whirl	{try} it
+{take} a stab at it	{try} it
+{give} it my all	{do} my best
+{give} me a hand	{help} me
+{lend} me a hand	{help} me
+{give} me the creeps	{scare} me
+{give} me goosebumps	{make} me shiver
+{give} me the cold shoulder	{ignore} me
+{give} me a hard time	{cause} me trouble
+{give} me a piece of my mind	{tell} me what I think
+{give} up the ghost	{die}
+{scare} the shit out of me	{scare} me to death
+{scare} the crap out of me	{scare} me to death
+{scare} the hell out of me	{scare} me to death
+{scare} the living daylights out of me	{scare} me to death
+{beat} the shit out of me	{beat} me up badly
+{beat} the crap out of me	{beat} me up badly
+{beat} the hell out of me	{beat} me up badly
+{beat} the shit outta me	{beat} me up badly
+{beat} the crap outta me	{beat} me up badly
+{beat} the shit outta each other	{beat} each other up badly
+{beat} the shit out of each other	{beat} each other up badly
+{kick} my ass	{beat} me up
+{kick} my butt	{beat} me up
+{whoop} my ass	{beat} me up
+{teach} me a lesson	{punish} me
+{wipe} the floor with me	{defeat} me easily
+{mop} the floor with me	{defeat} me easily
+{make} mincemeat of me	{defeat} me easily
+{make} short work of me	{defeat} me quickly
+{get} the better of me	{defeat} me
+{get} the upper hand	{gain} the advantage
+{have} the upper hand	{have} the advantage
+no match for me	much weaker than me
+a sitting duck	an easy target
+sitting ducks	easy targets
+a cold day in hell	never
+when hell freezes over	never
+when pigs fly	never
+over my dead body	I will never allow it
+fat chance	no way
+not a chance in hell	no way
+not on my watch	I will not allow it
+like hell I will	I certainly will not
+{burn} the midnight oil	{work} late at night
+{pull} an all-nighter	{stay} up all night
+{hit} the hay	{go} to bed
+{hit} the sack	{go} to bed
+{hit} the road	{set} off
+{hit} the books	{study}
+{hit} the jackpot	{get} very lucky
+{hit} the bottle	{drink} too much
+{hit} it off	{become} friends quickly
+{hit} rock bottom	{reach} the worst point
+{hit} the nail on the head	{guess} exactly right
+{hit} a snag	{run} into a problem
+three sheets to the wind	very drunk
+{have} a crush on me	{love} me secretly
+head over heels	madly in love
+{pop} the question	{propose} marriage
+{tie} the knot	{get} married
+{get} hitched	{get} married
+{break} up with me	{end} the relationship with me
+get a room	go somewhere private
+{get} cold feet	{get} scared
+{chicken} out	{get} scared
+{wimp} out	{get} scared
+{lose} my nerve	{get} scared
+{lose} my mind	{go} mad
+{lose} my marbles	{go} mad
+out of my mind	mad
+off my rocker	mad
+off his rocker	mad
+{go} bananas	{go} mad
+{go} nuts	{go} mad
+{have} a screw loose	{be} a little mad
+{have} butterflies in my stomach	{be} nervous
+{have} a bone to pick with me	{have} a complaint about me
+{have} my hands full	{be} very busy
+{have} a lot on my plate	{be} very busy
+{have} bigger fish to fry	{have} more important things to do
+bigger fish to fry	more important things to do
+{have} a blast	{have} great fun
+{have} a soft spot for	{like}
+{have} a sweet tooth	{love} sweets
+{have} a heart of gold	{be} very kind
+{have} second thoughts	{doubt}
+{have} it coming	{deserve} it
+serves you right	you deserved it
+serves him right	he deserved it
+serves her right	she deserved it
+serves them right	they deserved it
+{have} the guts	{have} the courage
+{have} the balls	{have} the courage
+{have} the nerve	{have} the audacity
+the nerve of	how dare
+{have} what it takes	{have} enough strength
+{have} a knack for	{be} good at
+{be} a pain in the ass	{be} very annoying
+a pain in the ass	very annoying
+a pain in the neck	very annoying
+a pain in the butt	very annoying
+a thorn in my side	a constant problem
+a wild goose chase	a pointless search
+a needle in a haystack	something impossible to find
+a blessing in disguise	a hidden benefit
+a drop in the ocean	a tiny amount
+a dime a dozen	very common
+the tip of the iceberg	only a small part
+the last straw	the final insult
+the icing on the cake	an extra benefit
+the elephant in the room	the obvious problem
+the apple of my eye	my favorite person
+the spitting image of	exactly like
+{have} skeletons in my closet	{have} dark secrets
+skeletons in the closet	dark secrets
+once in a blue moon	very rarely
+at the drop of a hat	instantly
+in the blink of an eye	instantly
+in the nick of time	just in time
+in no time	very quickly
+in the long run	eventually
+better late than never	it is good that it happened at all
+sooner or later	eventually
+for the time being	for now
+until the cows come home	for a very long time
+from the bottom of my heart	with all my heart
+by the skin of my teeth	barely
+by the book	according to the rules
+off the hook	free from blame
+off the top of my head	without thinking
+off the record	secretly
+off the grid	in hiding
+out of the blue	suddenly
+out of the woods	out of danger
+out of my league	too good for me
+out of line	rude
+out of the question	impossible
+out of it today	absent-minded today
+on the fence	undecided
+on the house	free of charge
+on the run	hiding from pursuers
+on the ropes	close to defeat
+on my last legs	almost dead
+on the dot	exactly
+on the double	quickly
+on the tip of my tongue	almost remembered
+up in arms	very angry
+up for grabs	available to anyone
+up to no good	planning something bad
+up to speed	informed
+up to my ears in	overloaded with
+what's the catch	what is the trick
+what's eating you	what is bothering you
+what's gotten into you	what happened to you
+what gives?	what is happening?
+what the heck	what the hell
+what on earth	what the hell
+who in their right mind	what normal person
+you're pulling my leg	you're joking
+you've got to be kidding	you must be joking
+you gotta be kidding	you must be joking
+you're telling me!	I know that very well!
+you can say that again	I completely agree
+you bet!	of course!
+you bet your ass	of course
+you're on!	I accept the challenge!
+bring it on	come and fight me
+big deal	so what
+suit yourself	do as you wish
+knock yourself out	do as you wish
+be my guest	please, go ahead
+beats me!	I don't know!
+search me!	I don't know!
+{ring} a bell	{sound} familiar
+long time no see	I have not seen you for a long time
+speak of the devil	we were just talking about you
+long story short	in short
+to make a long story short	in short
+mark my words	remember what I say
+make no mistake	do not doubt it
+rest assured	do not worry
+for crying out loud	for God's sake
+for old times' sake	in memory of the past
+{jump} the gun	{start} too early
+{jump} to conclusions	{decide} too hastily
+{jump} down my throat	{shout} at me
+{jump} on the bandwagon	{follow} the crowd
+{cut} corners	{work} carelessly
+{cut} me some slack	{be} less strict with me
+{cut} my losses	{stop} before losing more
+{call} the shots	{give} the orders
+{call} my bluff	{expose} my bluff
+{call} a spade a spade	{speak} plainly
+{pick} on me	{bully} me
+{pick} a fight	{start} a fight
+{pick} my brain	{ask} me for advice
+{put} up with me	{tolerate} me
+{put} up with	{tolerate}
+{put} me on the spot	{embarrass} me
+{put} two and two together	{figure} it out
+{put} my foot down	{insist}
+{put} my foot in my mouth	{say} something stupid
+{put} all my eggs in one basket	{risk} everything at once
+{put} me out of my misery	{finish} me off
+{put} me to sleep	{make} me fall asleep
+{put} 'er to sleep	{make} her fall asleep
+{sleep} on it	{think} about it overnight
+{sleep} like a log	{sleep} soundly
+{sweep} it under the rug	{hide} it
+{sit} tight	{wait} patiently
+{stay} put	{stay} here
+{stick} around	{stay}
+{stick} out like a sore thumb	{be} too noticeable
+{stick} to my guns	{insist}
+{take} it out on me	{vent} anger on me
+{take} the bait	{fall} into the trap
+{take} the fall	{accept} the blame
+{take} me by surprise	{surprise} me
+{take} it with a grain of salt	{doubt} it
+{take} my breath away	{amaze} me
+{take} a rain check	{postpone} it
+{take} my word for it	{believe} me
+{tip} the scales	{decide} the outcome
+{toot} my own horn	{boast}
+{turn} a blind eye	{ignore} it
+{turn} the tables	{reverse} the situation
+{turn} the tide	{change} the course of the battle
+{turn} myself in	{surrender} to the authorities
+{turn} in for the night	{go} to bed
+{work} like a charm	{work} perfectly
+{work} my ass off	{work} very hard
+{bust} my ass	{work} very hard
+{freeze} my ass off	{freeze} badly
+{laugh} my ass off	{laugh} very hard
+{save} my ass	{save} me
+{save} my skin	{save} me
+{save} my breath	{stop} talking
+{kiss} my ass	{go} to hell
+{kiss} it goodbye	{lose} it forever
+{bend} over backwards	{try} very hard
+{break} the bank	{cost} too much
+{burn} my bridges	{leave} no way back
+{butter} me up	{flatter} me
+{suck} up to me	{flatter} me
+{catch} me off guard	{surprise} me
+{catch} me red-handed	{catch} me at the crime
+{catch} my breath	{rest} a little
+{catch} my drift	{understand} me
+{catch} some z's	{sleep} a little
+{cover} my ass	{protect} myself
+{cover} my tracks	{hide} the evidence
+{cry} wolf	{raise} a false alarm
+{cry} over spilled milk	{regret} what cannot be changed
+{dig} my own grave	{destroy} myself
+{drag} my feet	{delay}
+{draw} the line	{set} a limit
+{drop} me a line	{write} to me
+{drop} the ball	{make} a mistake
+{eat} my words	{admit} I was wrong
+{face} the music	{accept} the consequences
+{fall} for it	{believe} the trick
+{fall} apart at the seams	{break} down completely
+{fit} the bill	{be} suitable
+{follow} suit	{do} the same
+{freak} out	{panic}
+{get} a move on	{hurry}
+{get} it off my chest	{confess} it
+{get} my act together	{become} serious
+{get} my hands dirty	{do} the dirty work
+{get} out of hand	{become} uncontrollable
+{get} the picture	{understand}
+{get} the hang of it	{learn} how to do it
+{get} the hang of this	{learn} how to do this
+{get} wind of	{hear} about
+{get} to the bottom of	{find} the truth about
+{get} cocky	{become} overconfident
+{get} even with me	{take} revenge on me
+{get} back at me	{take} revenge on me
+{get} away with murder	{do} anything unpunished
+{have} a go at me	{attack} me
+{hold} a grudge	{stay} offended
+{hold} my own	{resist} well
+{hold} my ground	{resist} firmly
+{hold} down the fort	{stay} here in charge
+{hang} by a thread	{be} in great danger
+{kill} two birds with one stone	{do} two things at once
+{kill} time	{pass} the time
+{kill} the mood	{ruin} the mood
+{know} the ropes	{have} experience
+{know} it like the back of my hand	{know} it perfectly
+like the back of my hand	perfectly
+like father, like son	the son is the same as the father
+{learn} the hard way	{learn} from bitter experience
+{leave} no stone unturned	{search} everywhere
+{live} and let live	{live} in peace
+{live} it up	{enjoy} life
+{lose} track of time	{forget} about the time
+{lose} face	{be} disgraced
+{make} a killing	{earn} a lot of money
+{make} ends meet	{have} enough money to live
+{make} a scene	{cause} a scandal
+{make} my day	{make} me happy
+{make} my blood boil	{make} me furious
+{make} my skin crawl	{disgust} me
+{make} a run for it	{run} away
+{make} a break for it	{run} away
+{make} out with me	{kiss} me
+{make} myself scarce	{leave} quietly
+{make} myself at home	{feel} at home
+{nail} it	{do} it perfectly
+{pay} through the nose	{pay} too much
+{pay} me a visit	{visit} me
+{pull} strings	{use} connections
+{pull} the plug	{stop} it
+{pull} the trigger on it	{decide} on it
+{pull} through	{survive}
+{rack} my brain	{think} hard
+{raise} hell	{cause} chaos
+{read} between the lines	{see} the hidden meaning
+{read} my mind	{guess} my thoughts
+{rub} it in	{remind} about it painfully
+{rub} me the wrong way	{annoy} me
+{rub} salt in the wound	{make} it more painful
+{run} my mouth	{talk} too much
+{shoot} my mouth off	{talk} too much
+{run} out of steam	{lose} strength
+{run} in the family	{be} inherited
+{see} the light of day	{appear}
+{see} through me	{understand} my real intentions
+{sell} like hotcakes	{sell} very quickly
+{show} my true colors	{reveal} my real nature
+{show} me the ropes	{teach} me the job
+{split} hairs	{argue} about trifles
+{steal} my thunder	{take} my glory
+{steal} the show	{attract} all the attention
+{swallow} my pride	{humble} myself
+{talk} shit about me	{speak} badly about me
+{talk} my ear off	{talk} to me too much
+{talk} me into it	{persuade} me
+{think} outside the box	{think} creatively
+{throw} a fit	{get} hysterical
+{throw} a tantrum	{get} hysterical
+{throw} a wrench in	{ruin}
+{toe} the line	{obey} the rules
+{wear} my heart on my sleeve	{show} my feelings openly
+{wrap} my head around	{understand}
+{wing} it	{improvise}
+{wet} my pants	{be} terrified
+{wet} my whistle	{have} a drink
+armed to the teeth	heavily armed
+bad blood	hatred
+bad apple	bad person
+big shot	important person
+bigwig	important person
+born yesterday	naive
+busy as a bee	very busy
+cold-blooded	ruthless
+couch potato	lazy person
+cream of the crop	best of the best
+dead as a doornail	completely dead
+dead tired	very tired
+dead meat	a dead man
+dead to the world	fast asleep
+dog-tired	very tired
+beat up and tired	very tired
+drunk as a skunk	very drunk
+every nook and cranny	every corner
+far cry from	very different from
+fair and square	honestly
+few and far between	very rare
+fishy	suspicious
+fit as a fiddle	perfectly healthy
+free-for-all	chaotic fight
+goody two-shoes	prude
+gut feeling	intuition
+half-assed	careless
+hard-boiled	tough
+hard nut to crack	difficult problem
+tough nut to crack	difficult problem
+tough cookie	tough person
+tough luck	bad luck
+hell of a lot	very many
+in one piece	unharmed
+in over my head	unable to cope
+in my right mind	sane
+in the same boat	in the same situation
+in cahoots with	in a conspiracy with
+in broad daylight	in the middle of the day
+in cold blood	mercilessly
+jack of all trades	person of many skills
+killjoy	boring person
+party pooper	boring person
+buzzkill	boring person
+last ditch	desperate
+last-ditch	desperate
+loose cannon	unpredictable person
+low-life	scum
+lowlife	scum
+nutcase	madman
+nutjob	madman
+no-brainer	obvious choice
+nothing to sneeze at	quite serious
+odds and ends	various small things
+over the hill	too old
+pipe dream	impossible dream
+rags to riches	poverty to wealth
+rough around the edges	a little rude
+rule of thumb	general rule
+run-of-the-mill	ordinary
+safe and sound	unharmed
+second to none	the best
+smart-ass	wise guy
+smartass	wise guy
+dumbass	idiot
+jackass	idiot
+airhead	fool
+blockhead	fool
+chump	fool
+small fry	unimportant people
+snake in the grass	traitor
+sore loser	person who cannot lose with dignity
+spick and span	perfectly clean
+stone-cold	absolutely
+strings attached	hidden conditions
+son of a gun	rascal
+through thick and thin	in good times and bad
+thick as thieves	very close friends
+two-faced	hypocritical
+wet behind the ears	inexperienced
+whippersnapper	youngster
+your days are numbered	you will die soon
+your loss	you will regret it
+your goose is cooked	you are finished
+a taste of my own medicine	the same treatment
+haveta	have to
+hafta	have to
+set for life	rich for life
+grunt work	dirty work
+out and about	outside
+get checked in	get a room
+for heaven's sake	for God's sake
+cross my heart	I swear
+pinky swear	solemn promise
+no ifs, ands, or buts	no objections
+so far so good	everything is fine so far
+the coast is clear	there is nobody around
+the jig is up	you have been caught
+the gig is up	you have been caught
+the cat's out of the bag	the secret is revealed
+there you have it	that is all
+easier said than done	it is difficult to do
+easy does it	slowly and carefully
+get this show on the road	begin
+let's roll	let's go
+let's bounce	let's leave
+let's hit it	let's begin
+let's call it even	now we owe each other nothing
+{call} it even	{consider} the debt paid
+count me in	I will join
+count me out	I will not join
+{count} on me	{rely} on me
+I'm all ears	I am listening carefully
+I'm broke	I have no money
+I'm screwed	I am finished
+we're screwed	we are finished
+you're screwed	you are finished
+I'm toast	I am finished
+we're toast	we are finished
+you're toast	you are finished
+#end
